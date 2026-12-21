@@ -12,7 +12,8 @@ const papers = [
     "summary": "We train diffusion models to build an image in stages. Early decisions set the layout, later ones refine the structure and details. HT-GRPO assigns credit according to when each token contributes to the image.",
     "badge": "Poster",
     "code": "https://github.com/Alpha-VLLM/Lumina-DiMOO",
-    "conference": "https://neurips.cc/virtual/2026/poster/155890"
+    "conference": "https://neurips.cc/virtual/2026/poster/155890",
+    "figureLabel": "Fig. 3 · HT-GRPO training framework"
   },
   {
     "id": "mice",
@@ -25,7 +26,8 @@ const papers = [
     "url": "https://proceedings.mlr.press/v306/luo26ak.html",
     "summary": "Can a model keep one reference’s subject, another’s style and a third’s setting in a single image? MICE-Bench tests 13 models on 3,119 creation and editing cases with two to seven references.",
     "pages": "83169--83197",
-    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/luo26ak/luo26ak.pdf"
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/luo26ak/luo26ak.pdf",
+    "figureLabel": "Fig. 2 · Four stages of benchmark construction"
   },
   {
     "id": "tts",
@@ -38,7 +40,8 @@ const papers = [
     "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xin_dMLLM-TTS_Self-Verified_and_Efficient_Test-Time_Scaling_for_Diffusion_Multi-Modal_Large_CVPR_2026_paper.pdf",
     "summary": "We use the model’s own visual understanding to score candidate images as it generates them. Hierarchical search prunes weak candidates early and spends more computation refining promising ones.",
     "pages": "35726--35735",
-    "code": "https://github.com/Alpha-VLLM/Lumina-DiMOO"
+    "code": "https://github.com/Alpha-VLLM/Lumina-DiMOO",
+    "figureLabel": "Fig. 3 · Self-verification and hierarchical trajectory search"
   },
   {
     "id": "survey",
@@ -50,7 +53,8 @@ const papers = [
     "year": 2026,
     "url": "https://doi.org/10.1007/s11263-026-02864-6",
     "summary": "We organize visual parameter-efficient fine-tuning methods into four families and introduce V-PEFT Bench to compare them across diverse visual tasks. The figure comes from the preprint.",
-    "preprint": "https://arxiv.org/abs/2402.02242"
+    "preprint": "https://arxiv.org/abs/2402.02242",
+    "figureLabel": "Preprint Fig. 3 · Architectures for parameter-efficient fine-tuning"
   },
   {
     "id": "grpo",
@@ -61,7 +65,8 @@ const papers = [
     "venue": "arXiv",
     "year": 2026,
     "url": "https://arxiv.org/abs/2606.16733",
-    "summary": "We derive policy optimization methods from expected reward and trace how choices about baselines, sampling and normalization lead to GRPO and its variants."
+    "summary": "We derive policy optimization methods from expected reward and trace how choices about baselines, sampling and normalization lead to GRPO and its variants.",
+    "figureLabel": "Fig. 1 · Derivation of policy optimization methods"
   },
   {
     "id": "dimoo",
@@ -74,7 +79,8 @@ const papers = [
     "url": "https://arxiv.org/abs/2510.06308",
     "summary": "Lumina-DiMOO uses one discrete diffusion model for multimodal understanding, generation and editing. I worked on Self-GRPO, which uses the model’s own judgments to improve alignment between prompts and images.",
     "project": "https://synbol.github.io/Lumina-DiMOO/",
-    "code": "https://github.com/Alpha-VLLM/Lumina-DiMOO"
+    "code": "https://github.com/Alpha-VLLM/Lumina-DiMOO",
+    "figureLabel": "Fig. 3 · Discrete diffusion training and inference"
   },
   {
     "id": "tr",
@@ -87,7 +93,8 @@ const papers = [
     "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Luo_TR-PTS_Task-Relevant_Parameter_and_Token_Selection_for_Efficient_Tuning_ICCV_2025_paper.pdf",
     "summary": "TR-PTS selects both the parameters to update and the image tokens to retain. It uses Fisher information to identify useful parameters and merges redundant visual tokens.",
     "code": "https://github.com/synbol/TR-PTS",
-    "pages": "4360--4369"
+    "pages": "4360--4369",
+    "figureLabel": "Fig. 3 · Parameter and token selection"
   },
   {
     "id": "bench",
@@ -101,7 +108,8 @@ const papers = [
     "summary": "V-PETL Bench compares 25 transfer learning methods across 30 datasets. The benchmark covers image recognition, video action recognition and dense prediction.",
     "pages": "80522--80535",
     "project": "https://v-petl-bench.github.io/",
-    "badge": "Datasets and Benchmarks"
+    "badge": "Datasets and Benchmarks",
+    "figureLabel": "Fig. 3 · Four-layer benchmarking framework"
   },
   {
     "id": "adapt",
@@ -112,7 +120,8 @@ const papers = [
     "venue": "arXiv",
     "year": 2024,
     "url": "https://arxiv.org/abs/2409.01341",
-    "summary": "We investigate how a small number of labeled examples can guide a model as it adapts to a new data distribution at test time."
+    "summary": "We investigate how a small number of labeled examples can guide a model as it adapts to a new data distribution at test time.",
+    "figureLabel": "Fig. 3 · Two-stage adaptation with few-shot guidance"
   },
   {
     "id": "st",
@@ -125,6 +134,7 @@ const papers = [
     "url": "https://doi.org/10.1007/978-3-031-30678-5_7",
     "summary": "A classifier and a nearest-class comparison each vote on a target image. Agreement between the two helps identify reliable pseudo-labels for self-training. This diagram illustrates the selection step.",
     "pages": "84--99",
-    "badge": "Oral"
+    "badge": "Oral",
+    "figureLabel": "Method schematic · Label and feature voting (redrawn)"
   }
 ];

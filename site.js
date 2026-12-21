@@ -117,7 +117,7 @@ function icon(key) {
 }
 function buildPaper(p) {
   const article = document.createElement('article');
-  const figure = 'assets/papers/' + p.id + (p.id==='st'?'.svg':'.webp');
+  const figure = 'assets/papers/' + p.id + (p.id==='st'?'.svg':'.webp') + '?v=method';
   const category = p.venue==='IJCV' ? 'Journal' : p.venue==='arXiv' ? 'Preprint' : 'Conference';
   article.id = p.id;
   article.dataset.type = category;
@@ -129,7 +129,7 @@ function buildPaper(p) {
   const resources = Object.entries(links).filter(([,url]) => url).map(([name,url]) => '<a href="'+url+'">'+icon(name)+name+'</a>').join('');
   article.innerHTML = `
     <button class="preview" aria-label="Preview ${p.short}">
-      <img loading="lazy" src="${figure}" alt="">${icon('Zoom')}
+      <img loading="lazy" src="${figure}" alt="${p.figureLabel}">${icon('Zoom')}
     </button>
     <div>
       <span class="venue ${category}">${p.venue} ${p.year}</span>${p.badge ? '<span class="venue highlight">'+p.badge+'</span>' : ''}
@@ -154,7 +154,9 @@ function buildPaper(p) {
   }
   showAuthors(false);
   $('.preview',article).onclick = () => openViewer(p.short+' · '+p.venue+' '+p.year,
-    `<img src="${figure}" alt="${p.short} overview"><p>${p.summary}</p><a href="${p.url}">Read paper ↗</a>`);
+    `<figure><a href="${figure}" target="_blank" rel="noopener" aria-label="Open full size method diagram"><img src="${figure}" alt="${p.figureLabel}"></a>
+      <figcaption>${p.figureLabel} <a href="${figure}" target="_blank" rel="noopener">Full size ↗</a></figcaption></figure>
+      <p>${p.summary}</p><a href="${p.url}">Read paper ↗</a>`);
   $('.cite',article).onclick = () => cite(p);
   $('#papers').append(article);
 }

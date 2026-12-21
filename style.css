@@ -132,6 +132,11 @@ html:has(dialog[open]){overflow:hidden}
 .close{font-size:30px;width:36px;flex:none}
 .dialog-content{padding:24px}
 .dialog-content img{width:100%;height:auto;max-height:64vh;object-fit:contain}
+dialog:has(figure){width:min(1110px,94%)}
+.dialog-content figure{margin:0}
+.dialog-content figure img{cursor:zoom-in;background:white}
+figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:18px;font-size:14px;color:var(--soft);margin-top:12px}
+figcaption a{white-space:nowrap}
 .dialog-content pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}
 @media(max-width:1090px){
  .wrap{width:89%}.bar{gap:22px}.bio p{font-size:16px}.pixel{font-size:14px;padding:8px 12px}.contacts{gap:10px}
