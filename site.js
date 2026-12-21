@@ -30,7 +30,9 @@ const sections = all('main section');
 const tabs = all('nav a');
 function setSection() {
   const end = scrollY + innerHeight >= document.documentElement.scrollHeight - 3;
-  const active = end ? sections.at(-1) : sections.filter(s=>s.getBoundingClientRect().top < 165).at(-1);
+  const linked = sections.find(s => '#'+s.id === location.hash);
+  const lastVisible = linked && linked.getBoundingClientRect().top >= 0 ? linked : sections.at(-1);
+  const active = end ? lastVisible : sections.filter(s => s.getBoundingClientRect().top < 165).at(-1);
   tabs.forEach(a => {
     if (a.hash === '#'+active?.id) a.setAttribute('aria-current','location');
     else a.removeAttribute('aria-current');
@@ -172,5 +174,6 @@ function revealPaper() {
   }
 }
 window.addEventListener('hashchange',revealPaper);
+window.addEventListener('hashchange',setSection);
 window.addEventListener('load',revealPaper);
 setSection();
