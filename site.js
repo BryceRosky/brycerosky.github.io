@@ -116,7 +116,7 @@ function icon(key) {
 }
 function buildPaper(p) {
   const article = document.createElement('article');
-  const figure = 'assets/papers/' + p.id + '.webp?v=method';
+  const figure = 'assets/papers/' + p.id + '.webp?v=' + (p.figureVersion || 'method');
   const category = p.venue==='IJCV' ? 'Journal' : p.venue==='arXiv' ? 'Preprint' : 'Conference';
   article.id = p.id;
   article.dataset.type = category;
@@ -153,7 +153,7 @@ function buildPaper(p) {
   }
   showAuthors(false);
   $('.preview',article).onclick = () => openViewer(p.short+' · '+p.venue+' '+p.year,
-    `<figure><a href="${figure}" target="_blank" rel="noopener" aria-label="Open full size method diagram"><img src="${figure}" alt="${p.figureLabel}"></a>
+    `<figure><a href="${figure}" target="_blank" rel="noopener" aria-label="Open full size figure"><img src="${figure}" alt="${p.figureLabel}"></a>
       <figcaption>${p.figureLabel} <a href="${figure}" target="_blank" rel="noopener">Full size ↗</a></figcaption></figure>
       <p>${p.summary}</p><a href="${p.url}">Read paper ↗</a>`);
   $('.cite',article).onclick = () => cite(p);

@@ -27,7 +27,34 @@ const papers = [
     "summary": "Can a model keep one reference’s subject, another’s style and a third’s setting in a single image? MICE-Bench tests 13 models on 3,119 creation and editing cases with two to seven references.",
     "pages": "83169--83197",
     "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/luo26ak/luo26ak.pdf",
-    "figureLabel": "Fig. 2 · Four stages of benchmark construction"
+    "figureLabel": "Fig. 1 · MICE-Bench tasks, concepts and evaluation metrics",
+    "figureVersion": "teaser"
+  },
+  {
+    "id": "tr",
+    "short": "TR-PTS",
+    "title": "TR-PTS: Task-Relevant Parameter and Token Selection for Efficient Tuning",
+    "authors": "Siqi Luo, Haoran Yang, Yi Xin, Mingyang Yi, Guangyang Wu, Guangtao Zhai, Xiaohong Liu",
+    "equal": 3,
+    "venue": "ICCV",
+    "year": 2025,
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Luo_TR-PTS_Task-Relevant_Parameter_and_Token_Selection_for_Efficient_Tuning_ICCV_2025_paper.pdf",
+    "summary": "TR-PTS selects both the parameters to update and the image tokens to retain. It uses Fisher information to identify useful parameters and merges redundant visual tokens.",
+    "code": "https://github.com/synbol/TR-PTS",
+    "pages": "4360--4369",
+    "figureLabel": "Fig. 3 · Parameter and token selection"
+  },
+  {
+    "id": "adapt",
+    "short": "Few-shot Guidance",
+    "title": "Enhancing Test Time Adaptation with Few-shot Guidance",
+    "authors": "Siqi Luo, Yi Xin, Yuntao Du, Tao Tan, Guangtao Zhai, Xiaohong Liu",
+    "equal": 0,
+    "venue": "arXiv",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2409.01341",
+    "summary": "We investigate how a small number of labeled examples can guide a model as it adapts to a new data distribution at test time.",
+    "figureLabel": "Fig. 3 · Two-stage adaptation with few-shot guidance"
   },
   {
     "id": "tts",
@@ -41,7 +68,8 @@ const papers = [
     "summary": "We use the model’s own visual understanding to score candidate images as it generates them. Hierarchical search prunes weak candidates early and spends more computation refining promising ones.",
     "pages": "35726--35735",
     "code": "https://github.com/Alpha-VLLM/Lumina-DiMOO",
-    "figureLabel": "Fig. 3 · Self-verification and hierarchical trajectory search"
+    "figureLabel": "Fig. 1 · Image generation with and without dMLLM-TTS",
+    "figureVersion": "teaser"
   },
   {
     "id": "survey",
@@ -80,21 +108,8 @@ const papers = [
     "summary": "Lumina-DiMOO uses one discrete diffusion model for multimodal understanding, generation and editing. I worked on Self-GRPO, which uses the model’s own judgments to improve alignment between prompts and images.",
     "project": "https://synbol.github.io/Lumina-DiMOO/",
     "code": "https://github.com/Alpha-VLLM/Lumina-DiMOO",
-    "figureLabel": "Fig. 3 · Discrete diffusion training and inference"
-  },
-  {
-    "id": "tr",
-    "short": "TR-PTS",
-    "title": "TR-PTS: Task-Relevant Parameter and Token Selection for Efficient Tuning",
-    "authors": "Siqi Luo, Haoran Yang, Yi Xin, Mingyang Yi, Guangyang Wu, Guangtao Zhai, Xiaohong Liu",
-    "equal": 3,
-    "venue": "ICCV",
-    "year": 2025,
-    "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Luo_TR-PTS_Task-Relevant_Parameter_and_Token_Selection_for_Efficient_Tuning_ICCV_2025_paper.pdf",
-    "summary": "TR-PTS selects both the parameters to update and the image tokens to retain. It uses Fisher information to identify useful parameters and merges redundant visual tokens.",
-    "code": "https://github.com/synbol/TR-PTS",
-    "pages": "4360--4369",
-    "figureLabel": "Fig. 3 · Parameter and token selection"
+    "figureLabel": "Fig. 1 · Lumina-DiMOO multimodal capabilities",
+    "figureVersion": "teaser"
   },
   {
     "id": "bench",
@@ -110,17 +125,5 @@ const papers = [
     "project": "https://v-petl-bench.github.io/",
     "badge": "Datasets and Benchmarks",
     "figureLabel": "Fig. 3 · Four-layer benchmarking framework"
-  },
-  {
-    "id": "adapt",
-    "short": "Few-shot Guidance",
-    "title": "Enhancing Test Time Adaptation with Few-shot Guidance",
-    "authors": "Siqi Luo, Yi Xin, Yuntao Du, Tao Tan, Guangtao Zhai, Xiaohong Liu",
-    "equal": 0,
-    "venue": "arXiv",
-    "year": 2024,
-    "url": "https://arxiv.org/abs/2409.01341",
-    "summary": "We investigate how a small number of labeled examples can guide a model as it adapts to a new data distribution at test time.",
-    "figureLabel": "Fig. 3 · Two-stage adaptation with few-shot guidance"
   }
 ];
