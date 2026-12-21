@@ -122,19 +122,5 @@ const papers = [
     "url": "https://arxiv.org/abs/2409.01341",
     "summary": "We investigate how a small number of labeled examples can guide a model as it adapts to a new data distribution at test time.",
     "figureLabel": "Fig. 3 · Two-stage adaptation with few-shot guidance"
-  },
-  {
-    "id": "st",
-    "short": "ST-LFC",
-    "title": "Self-Training with Label-Feature-Consistency for Domain Adaptation",
-    "authors": "Yi Xin, Siqi Luo, Pengsheng Jin, Yuntao Du, Chongjun Wang",
-    "equal": 2,
-    "venue": "DASFAA",
-    "year": 2023,
-    "url": "https://doi.org/10.1007/978-3-031-30678-5_7",
-    "summary": "A classifier and a nearest-class comparison each vote on a target image. Agreement between the two helps identify reliable pseudo-labels for self-training. This diagram illustrates the selection step.",
-    "pages": "84--99",
-    "badge": "Oral",
-    "figureLabel": "Method schematic · Label and feature voting (redrawn)"
   }
 ];

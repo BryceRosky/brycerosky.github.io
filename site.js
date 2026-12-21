@@ -66,8 +66,7 @@ const venues = {
   CVPR: 'Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition',
   ICCV: 'Proceedings of the IEEE/CVF International Conference on Computer Vision',
   ICML: 'Proceedings of the 43rd International Conference on Machine Learning',
-  IJCV: 'International Journal of Computer Vision',
-  DASFAA: 'Database Systems for Advanced Applications'
+  IJCV: 'International Journal of Computer Vision'
 };
 function bibtex(p) {
   const type = p.venue === 'arXiv' ? 'misc' : p.venue === 'IJCV' ? 'article' : 'inproceedings';
@@ -117,7 +116,7 @@ function icon(key) {
 }
 function buildPaper(p) {
   const article = document.createElement('article');
-  const figure = 'assets/papers/' + p.id + (p.id==='st'?'.svg':'.webp') + '?v=method';
+  const figure = 'assets/papers/' + p.id + '.webp?v=method';
   const category = p.venue==='IJCV' ? 'Journal' : p.venue==='arXiv' ? 'Preprint' : 'Conference';
   article.id = p.id;
   article.dataset.type = category;
